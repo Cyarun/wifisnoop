@@ -1,0 +1,54 @@
+# Environment
+.env
+.env.local
+*.local
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Node
+node_modules/
+dashboard/dist/
+dashboard/build/
+.next/
+
+# ESP-IDF
+firmware/**/build/
+firmware/**/sdkconfig.old
+firmware/**/managed_components/
+
+# Data
+training/datasets/*.csv
+training/datasets/*.npy
+training/datasets/*.pt
+training/datasets/*.pkl
+*.h5
+*.hdf5
+
+# Models
+models/**/*.pth
+models/**/*.onnx
+models/**/*.pt
+!models/**/*.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Redis
+dump.rdb
